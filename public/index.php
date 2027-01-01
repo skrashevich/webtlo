@@ -1246,7 +1246,7 @@ $cs = static function(string $section, string $key, int|string $default = '') us
                 <a href="probe.php" target="_blank" style="font-size: small">Тест конфигурации</a>
 
                 <hr />
-                <p>Copyright © 2016-2026 Keepers Team</p>
+                <p>Copyright © 2016-2027 Keepers Team</p>
             </div>
         </div>
     </div>
